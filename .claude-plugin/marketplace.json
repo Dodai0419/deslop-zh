@@ -1,0 +1,1 @@
+{"name": "deslop-zh", "owner": {"name": "Dodai0419"}, "plugins": [{"name": "deslop-zh", "source": "./", "description": "Find the AI tone in Chinese drafts per model (GPT, DeepSeek, Claude): 75 tic patterns plus an academic audit, one Python file."}]}

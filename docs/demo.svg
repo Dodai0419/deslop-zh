@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="516" viewBox="0 0 1000 516">
+<rect width="1000" height="516" rx="10" fill="#0d1117"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f56"/><circle cx="40" cy="18" r="6" fill="#ffbd2e"/><circle cx="60" cy="18" r="6" fill="#27c93f"/>
+<text x="84" y="23" fill="#8b949e" font-family="Consolas,Menlo,monospace" font-size="13">deslop-zh --demo --summary (real output)</text>
+<text x="18" y="58" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">$ python deslop_zh.py --demo --summary</text>
+<text x="18" y="77" fill="#79c0ff" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">##### Model tics (bu-dai-biao)</text>
+<text x="18" y="96" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">汉字数：197  英文词数：43</text>
+<text x="18" y="115" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">模型        加权密度(每千字)  命中数</text>
+<text x="18" y="134" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">gpt-codex            114.9      15</text>
+<text x="18" y="153" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">shared                30.7       8</text>
+<text x="18" y="172" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">claude-en              3.8       1</text>
+<text x="18" y="191" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">deepseek               0.0       0</text>
+<text x="18" y="210" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">claude                 0.0       0</text>
+<text x="18" y="229" fill="#79c0ff" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">##### Academic audit (nsfc-humanizer)</text>
+<text x="18" y="248" fill="#79c0ff" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">=== 1. Factual Integrity Diff (Numbers &amp; Citations) ===</text>
+<text x="18" y="267" fill="#ff7b72" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">Added numbers in revision   : [&#x27;35&#x27;]</text>
+<text x="18" y="286" fill="#ff7b72" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">Removed numbers from orig   : [&#x27;310&#x27;, &#x27;40&#x27;, &#x27;40&#x27;, &#x27;12&#x27;, &#x27;2024&#x27;]</text>
+<text x="18" y="305" fill="#7ee787" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">Added citations in revision : None (OK)</text>
+<text x="18" y="324" fill="#ff7b72" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">Removed citations from orig : [&#x27;(Smith, 2024)&#x27;]</text>
+<text x="18" y="343" fill="#79c0ff" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">=== 2. Chinese Academic / NSFC Audit ===</text>
+<text x="18" y="362" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">Paragraphs: 6 | Total chars: 493 | Markdown bold spans: 0 (guardrail &lt;= 5/page)</text>
+<text x="18" y="381" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">  P4: AI-words[EXCEEDS (&gt;2)]: [&#x27;赋能&#x27;, &#x27;至关重要&#x27;, &#x27;彰显了&#x27;] | Cliché-closer: [&#x27;综上所述&#x27;] | Triad-structure: 1</text>
+<text x="18" y="400" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">  P5: Vague-attribution(uncited?): [&#x27;研究表明&#x27;]</text>
+<text x="18" y="419" fill="#79c0ff" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">=== 3. English Biomedical / Academic Audit ===</text>
+<text x="18" y="438" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">Em-dashes: 0 (prefer 0 in biomedical prose)</text>
+<text x="18" y="457" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">  P6: 5 sents, word counts=[7, 14, 8, 6, 8], sd=3.1 [LOW RHYTHM VARIATION]</text>
+<text x="18" y="476" fill="#c9d1d9" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">    Candidate tells (8): &quot;testament&quot; (AI vocabulary), &quot;pivotal&quot; (AI vocabulary / hype), &quot;serves as&quot; (Copula avoidance) …</text>
+<text x="18" y="495" fill="#ff7b72" font-family="Consolas,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="13.5" xml:space="preserve">deslop-zh: most likely tics = gpt-codex (114.9 per 1,000 chars); numbers or citations changed</text>
+</svg>

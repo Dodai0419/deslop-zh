@@ -1,0 +1,5 @@
+{"name": "deslop-zh", "version": "0.1.0", "description": "Find the AI tone in Chinese drafts per model (GPT, DeepSeek, Claude): 75 tic patterns plus an academic audit, one Python file.", "author": {"name": "Dodai0419"},
+ "repository": "https://github.com/Dodai0419/deslop-zh", "license": "MIT",
+ "keywords": ["chinese", "humanizer", "ai-writing", "anti-slop", "agent-skills"], "skills": "./skills/",
+ "interface": {"displayName": "deslop-zh", "shortDescription": "Per-model AI-tone check for Chinese drafts", "category": "Coding",
+  "defaultPrompt": ["Check report.md for AI tone, tell me which model it sounds like, and rewrite the hits without changing any number"]}}
