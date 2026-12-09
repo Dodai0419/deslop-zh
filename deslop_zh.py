@@ -282,4 +282,7 @@ if __name__ == "__main__":
     for s in (sys.stdout, sys.stderr):
         if hasattr(s, "reconfigure"):
             s.reconfigure(encoding="utf-8")
+    # Universal newlines on stdin everywhere, as Windows Python does (upstream cases were recorded there).
+    if hasattr(sys.stdin, "reconfigure"):
+        sys.stdin.reconfigure(newline=None)
     raise SystemExit(main())
